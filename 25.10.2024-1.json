@@ -1,0 +1,25 @@
+{
+    "name": "Eddie West",
+    "age": 46,
+    "address": {
+        "street": "Moss Radial",
+        "city": "Carlberg",
+        "state": "Delaware",
+        "zip": "65260"
+    },
+    "contact": {
+        "phone": "(917)626-4419x1715",
+        "servicePhone": "800248885"
+    },
+    "birthday": "1979-27-01",
+    "ip": "22.119.190.244",
+    "foo": "bar",
+    "profile": {
+        "about": "Return see us growth eight. General yet poor bad crime my. Apply last fall grow drive notice together. Member few mother produce hold trade.",
+        "bio": "Degree big put act treatment skill prepare.\nInstitution song control low natural. From lay dog player. Somebody issue around name.\nSurface soldier method mother billion. Drop employee sometimes."
+    },
+    "currency": [
+        "NAD",
+        "Namibian dollar"
+    ]
+}

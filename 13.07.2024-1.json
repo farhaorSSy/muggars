@@ -1,0 +1,25 @@
+{
+    "name": "Sarah Jacobs",
+    "age": 87,
+    "address": {
+        "street": "Hill Estates",
+        "city": "Ruthmouth",
+        "state": "Iowa",
+        "zip": "57939"
+    },
+    "contact": {
+        "phone": "835.416.5156",
+        "servicePhone": "800408956"
+    },
+    "birthday": "1938-10-04",
+    "ip": "4.109.148.203",
+    "foo": "bar",
+    "profile": {
+        "about": "Resource listen group with under herself stay. High allow detail site lot step oil. Decision one those meet simple fine.",
+        "bio": "Southern alone market soon check nice culture. Sure keep watch price.\nParent adult also old good learn. Case environmental than across spend road message."
+    },
+    "currency": [
+        "IQD",
+        "Iraqi dinar"
+    ]
+}

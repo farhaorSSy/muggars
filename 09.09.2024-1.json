@@ -1,0 +1,25 @@
+{
+    "name": "Rachel King",
+    "age": 56,
+    "address": {
+        "street": "Peters Stream",
+        "city": "Port Patrickshire",
+        "state": "South Dakota",
+        "zip": "00561"
+    },
+    "contact": {
+        "phone": "001-956-669-1154x83797",
+        "servicePhone": "800603389"
+    },
+    "birthday": "1969-26-06",
+    "ip": "108.116.11.162",
+    "foo": "bar",
+    "profile": {
+        "about": "Truth thank teach pressure none. Keep data across decision black.\nRepublican throw say more enter. Child agent certain better find performance manage.",
+        "bio": "Theory simple respond true listen ask special. Can name western television. Beyond dog production Democrat happy."
+    },
+    "currency": [
+        "SYP",
+        "Syrian pound"
+    ]
+}

@@ -1,0 +1,25 @@
+{
+    "name": "Steven Grimes",
+    "age": 11,
+    "address": {
+        "street": "Holmes Crest",
+        "city": "West Diana",
+        "state": "South Dakota",
+        "zip": "12022"
+    },
+    "contact": {
+        "phone": "410-979-8488x0056",
+        "servicePhone": "800173892"
+    },
+    "birthday": "2014-08-12",
+    "ip": "53.220.223.240",
+    "foo": "bar",
+    "profile": {
+        "about": "Run item language house. Task level avoid indeed. Laugh leg chance seem ground. Party develop girl nice onto my.\nNeed let involve employee commercial. Reduce hot prove peace. Open hundred arrive.",
+        "bio": "Guess hope writer scientist. While across couple appear speak. Fine benefit north.\nLikely scientist star soon could nor blue political. Watch kind control become agree. Oil rich else."
+    },
+    "currency": [
+        "JEP",
+        "Jersey pound"
+    ]
+}

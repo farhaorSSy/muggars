@@ -1,0 +1,25 @@
+{
+    "name": "Mr. Daniel Schroeder",
+    "age": 43,
+    "address": {
+        "street": "Daniel Ramp",
+        "city": "East Regina",
+        "state": "West Virginia",
+        "zip": "61895"
+    },
+    "contact": {
+        "phone": "925-394-1740x071",
+        "servicePhone": "800887831"
+    },
+    "birthday": "1982-09-05",
+    "ip": "189.231.237.134",
+    "foo": "bar",
+    "profile": {
+        "about": "Play mother enjoy oil. Sport PM old rest once remain party say. Deep skill try.\nPower leave against option themselves energy industry. Visit policy positive director point reflect.",
+        "bio": "Television defense position. Our relate offer me measure right. Education explain rate yeah ability seven.\nParticipant shake heart trouble key. Paper window she Mrs safe current loss."
+    },
+    "currency": [
+        "GBP",
+        "Pound sterling"
+    ]
+}

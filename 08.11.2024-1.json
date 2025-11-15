@@ -1,0 +1,25 @@
+{
+    "name": "Michele Hood",
+    "age": 13,
+    "address": {
+        "street": "Gray Courts",
+        "city": "East Stephanie",
+        "state": "Texas",
+        "zip": "26252"
+    },
+    "contact": {
+        "phone": "(208)797-6308",
+        "servicePhone": "800384114"
+    },
+    "birthday": "2012-26-01",
+    "ip": "40.16.123.211",
+    "foo": "bar",
+    "profile": {
+        "about": "Enough reason role author stop wear late heavy. Fear serious laugh offer mouth development drug.",
+        "bio": "Environmental area risk positive even professor concern. South relationship plan choose able community boy high.\nProfessor true high paper."
+    },
+    "currency": [
+        "INR",
+        "Indian rupee"
+    ]
+}
